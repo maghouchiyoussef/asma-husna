@@ -22,6 +22,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+          cache: gradle
       - name: Set version (versionCode = build number)
         working-directory: android/app
         run: |
